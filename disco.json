@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "healthlab-frontend",
+  "description": "Vite-built React SPA for HealthLab’s nutrition experience.",
+  "image": {
+    "build": {
+      "dockerfile": "Dockerfile",
+      "context": "."
+    }
+  },
+  "runtime": {
+    "env": {
+      "PORT": "80"
+    },
+    "expose": [
+      {
+        "port": 80,
+        "protocol": "http"
+      }
+    ],
+    "healthcheck": {
+      "path": "/",
+      "interval": "30s"
+    }
+  }
+}
+
